@@ -1,0 +1,403 @@
+	<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Information System - Proposed Design</title>
+    <style>
+.welcome-box {
+    margin-top: 30px;
+}
+
+.stats-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.stat-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.progress-section {
+    margin-top: 30px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+.progress-bar {
+    width: 100%;
+    background: #ddd;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-top: 10px;
+}
+
+.progress-fill {
+    background: #28a745;
+    color: white;
+    text-align: center;
+    padding: 8px 0;
+}
+
+.today-classes, .notifications {
+    margin-top: 30px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+.today-classes ul, .notifications ul {
+    margin-top: 10px;
+    padding-left: 20px;
+}	
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #ffffff;
+        }
+
+        /* NAVIGATION */
+        nav {
+            background-color: #2D26FC;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav .logo {
+            color: white;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: #E31E1E;
+        }
+
+        /* SECTIONS */
+        section {
+            display: none;
+            padding: 60px;
+            text-align: center;
+        }
+
+        section:target {
+            display: block;
+        }
+
+        #home {
+            display: block;
+        }
+
+        h1 {
+            color: #1e3a5f;
+        }
+
+        .card {
+            background: #27821D;
+            padding: 30px;
+            margin: 20px auto;
+            width: 60%;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+             
+        }
+
+        img {
+            max-width: 200%;
+            height: 300px;
+            margin-top: 8px;
+            border-radius: 10px;
+        }
+
+        button {
+            padding: 10px 20px;
+            background-color: #3E4563;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #16314d;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #f1f1f1;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">ASIS Portal</div>
+    <div>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#login">Login</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#profile">Profile</a>
+        <a href="#subjects">Subjects</a>
+    </div>
+</nav>
+
+<!-- HOME -->
+<section id="home">
+    <h1>Welcome to Arellano Student Information System</h1>
+    <p>Welcome to Arellano Student Information System.</p>
+    <img src="au.img" alt="Banner">
+</section>
+
+
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+    <h1>About the System</h1>
+    <div class="card">
+        <p>
+            The Arellano Student Information System (ASIS) is a proposed system designed to simplify and organize student data management in an efficient and user-friendly way. This system provides a centralized platform where student records, academic information, and essential details can be easily accessed and managed.
+        </p>
+    </div>
+</section>
+
+<!-- LOGIN -->
+<section id="login">
+    <h1>Login Page</h1>
+    <div class="card">
+        <p>Username</p>
+        <input type="text" style="width:100%; padding:10px;"><br><br>
+
+        <p>Password</p>
+        <input type="password" style="width:100%; padding:10px;"><br><br>
+
+        <a href="#dashboard">
+            <button>Login</button>
+        </a>
+    </div>
+</section>
+
+<!-- DASHBOARD -->
+<section id="dashboard">
+    <h1>Student Dashboard</h1>
+    <div class="card"> 
+      
+        <div class="card">
+        <p><strong>Name:</strong> Juslie Dominic J. Arnaiz</p>
+        <p><strong>Student ID:</strong> 25-00434</p>
+        <p><strong>Course:</strong> BS Information Technology</p>
+        <p><strong>Year Level:</strong> 1st Year</p>
+        <!-- WELCOME MESSAGE -->
+<div class="welcome-box">
+    <h2>Welcome back, Juslie 👋</h2>
+    <p>Here’s your academic summary for today.</p>
+</div>
+
+<!-- QUICK STATS -->
+<div class="stats-container">
+    <div class="stat-card">
+        <h3>📚 Enrolled Subjects</h3>
+        <p>4	 Subjects</p>
+    </div>
+
+    <div class="stat-card">
+        <h3>📝 Current GWA</h3>
+        <p>1.75</p>
+    </div>
+
+    <div class="stat-card">
+        <h3>📅 Classes Today</h3>
+        <p>2 Classes</p>
+    </div>
+
+    <div class="stat-card">
+        <h3>⏳ Pending Tasks</h3>
+        <p>3 Activities</p>
+    </div>
+</div>
+
+<!-- GPA PROGRESS -->
+<div class="progress-section">
+    <h3>GWA Progress</h3>
+    <div class="progress-bar">
+        <div class="progress-fill" style="width:85%;">85%</div>
+    </div>
+</div>
+
+<!-- TODAY'S CLASSES -->
+<div class="today-classes">
+    <h3>📅 Today's Schedule</h3>
+    <ul>
+        <li>8:00 AM - 11:30 Programming (Main BLDG RM 201)</li>
+        <li>5:30 PM - 7:30  Intro to Human Interaction (Main BLDG RM 202)</li>
+    </ul>
+</div>
+
+<!-- NOTIFICATIONS -->
+<div class="notifications">
+    <h3>🔔 Announcements</h3>
+    <ul>
+        <li>📢 Finals exams start next week.</li>
+        <li>📌 Submit Prototype Project before Thursday.</li>
+        <li>🎉 Submit Discrete Math Project before Friday.</li>
+    </ul>
+</div>
+        
+    </div>
+</section>
+
+<!-- PROFILE -->
+<section id="profile">
+    <h1>Student Profile</h1>
+    <div class="card" style="text-align:center;">
+    <img src="sched.img" style="width:700px;"><br>
+    <p><strong>Name:</strong> Juslie Dominic J. Arnaiz</p>
+    <p><strong>Student ID:</strong> 25-00434</p>
+    <p><strong>Course:</strong> BS Information Technology</p>
+    <p><strong>Year Level:</strong> 1st Year</p>
+</div>
+</section>
+
+<!-- SUBJECTS -->
+<section id="subjects">
+    <h1>Enrolled Subjects</h1>
+    <div class="card">
+<div class="section">
+    <h2>📚 Enrolled Subjects</h2>
+    <table>
+        <tr>
+            <th>Subject Code</th>
+            <th>Subject Name</th>
+            <th>Instructor</th>
+            <th>Units</th>
+        </tr>
+        <tr>
+            <td>IT120LEC</td>
+            <td>Computer Programming 2(LEC) </td>
+            <td>Prof. Sarmiento</td>
+            <td>3</td>
+        </tr>
+        <tr>
+            <td>IT211</td>
+            <td>Intro to Human Interaction</td>
+            <td>Prof. Pineda</td>
+            <td>3</td>
+        </tr>
+        <tr>
+            <td>IT210</td>
+            <td>Discrete Mathematics</td>
+            <td>Prof. Cura</td>
+            <td>3</td>
+        </tr>
+        <tr>
+            <td>IT122</td>
+            <td>Intro to Web Design</td>
+            <td>Prof. Bautista</td>
+            <td>3</td>
+        </tr>
+    </table>
+</div>
+
+<!-- GRADES SECTION -->
+<div class="section">
+    <h2>📝 Grades</h2>
+    <table>
+        <tr>
+            <th>Subject</th>
+            <th>Prelim</th>
+            <th>Midterm</th>
+            <th>GWA</th>
+        </tr>
+        <tr>
+            <td>Computer Programming 2</td>
+            <td>2.00</td>
+            <td>1.50</td>
+            <td>1.75</td>
+        </tr>
+        <tr>
+            <td>Intro to Web Design</td>
+            <td>1.75</td>
+            <td>2.00</td>
+            <td>1.75</td>
+        </tr>
+        <tr>
+            <td>Discrete Mathematics</td>
+            <td>1.75</td>
+            <td>1.50</td>
+            <td>1.50</td>
+        </tr>
+            <td>Intro to Human Interaction</td>
+            <td>1.75</td>
+            <td>1.75</td>
+            <td>2.00</td>
+        </tr>
+    </table>
+
+    <h3 style="margin-top:15px;">GWA: 1.75</h3>
+</div>
+
+<!-- SCHEDULE SECTION -->
+<div class="section">
+    <h2>📅 Weekly Schedule</h2>
+    <table>
+        <tr>
+            <th>Day</th>
+            <th>Time</th>
+            <th>Subject</th>
+            <th>Room</th>
+        </tr>
+        <tr>
+            <td>Tuesday</td>
+            <td>8:00 AM - 10:00 AM</td>
+            <td>Programming 2</td>
+            <td>Lab 201</td>
+        </tr>
+        <tr>
+            <td>Wed</td>
+            <td>5:30 PM - 8:00 PM</td>
+            <td>Discrete Math</td>
+            <td>Room 202</td>
+        </tr>
+        <tr>
+            <td>Thursday</td>
+            <td>5:30 PM - 8:00 PM</td>
+            <td>Intro to Human Interaction</td>
+            <td>Room 203</td>
+        </tr>
+            <td>Saturday</td>
+            <td>1:00 PM - 3:00 PM</td>
+            <td>Intro to Web Design</td>
+            <td>Room 203</td>
+        </tr>
+    </table>
+</div>
+        
+    </div>
+</section>
+
+<footer>
+            © 2026 Student Information System 
+</footer>
+
+</body>
+</html>
